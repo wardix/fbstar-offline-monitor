@@ -1,0 +1,19 @@
+{
+  "name": "fbstar-offline-monitor",
+  "version": "0.0.1",
+  "description": "FBStar Offline Monitoring",
+  "main": "src/main.ts",
+  "scripts": {
+    "dev": "bun run --hot src/main.ts",
+    "start": "bun dist/main.js",
+    "build": "bun build --minify --outfile dist/main.js --target bun src/main.ts"
+  },
+  "dependencies": {
+    "axios": "^1.12.2",
+    "hono": "^4.9.10",
+    "mysql2": "^3.15.1"
+  },
+  "devDependencies": {
+    "@types/bun": "^1.2.23"
+  }
+}
